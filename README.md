@@ -22,4 +22,5 @@ Official open research mirror and free tools index for **[SCOIX.COM](https://sco
 <!-- XBYT-AUTO-BRIEFS:START -->
 ## Latest Research from scoix.com
 
+- **2026-12-25** — [Technical Analysis: US Corporate Entity Selection for Global Fintech & SaaS (2027)](https://scoix.com/company-formation/us-llc-vs-c-corp-european-founders-guide/) ([brief](briefs/2026-12-25-us-llc-vs-c-corp-european-founders-guide.md))
 <!-- XBYT-AUTO-BRIEFS:END -->
