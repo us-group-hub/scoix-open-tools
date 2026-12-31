@@ -2,6 +2,7 @@
 
 Automatically syndicated executive briefs with canonical links to [scoix.com](https://scoix.com/).
 
+- **2026-12-31** — [Technical Blueprint: Managing Multi-Jurisdiction US Tax Workflows for Foreign Tech Stacks](https://scoix.com/tax-compliance/us-sales-tax-european-companies-compliance/) · [Markdown brief](./2026-12-31-us-sales-tax-european-companies-compliance.md)
 - **2026-12-30** — [Architectural Analysis of Agentic Coordination Debt and API Resource Squeezes](https://scoix.com/company-formation/saastr-3-humans-21-agents-revenue-growth-unit-economics/) · [Markdown brief](./2026-12-30-saastr-3-humans-21-agents-revenue-growth-unit-economics.md)
 - **2026-12-29** — [2027 Cross-Border Fiscal Integration Architecture for US Exporters](https://scoix.com/tax-compliance/eu-vat-for-us-companies-2027-compliance-playbook/) · [Markdown brief](./2026-12-29-eu-vat-for-us-companies-2027-compliance-playbook.md)
 - **2026-12-28** — [EU-Expansion-2027: A Comparative Architecture of European Business Hubs](https://scoix.com/company-formation/germany-vs-netherlands-vs-ireland-us-company-expansion/) · [Markdown brief](./2026-12-28-germany-vs-netherlands-vs-ireland-us-company-expansion.md)
