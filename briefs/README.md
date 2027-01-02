@@ -2,6 +2,7 @@
 
 Automatically syndicated executive briefs with canonical links to [scoix.com](https://scoix.com/).
 
+- **2027-01-02** — [Protocol Architecture for Cross-Border European B2B Vendor Verification](https://scoix.com/business-insights/finding-verified-b2b-suppliers-europe-2027/) · [Markdown brief](./2027-01-02-finding-verified-b2b-suppliers-europe-2027.md)
 - **2027-01-01** — [Technical Specs for US-EU VAT Compliance and OSS Reporting](https://scoix.com/tax-compliance/eu-vat-oss-for-us-sellers-2027-compliance-guide/) · [Markdown brief](./2027-01-01-eu-vat-oss-for-us-sellers-2027-compliance-guide.md)
 - **2026-12-31** — [Technical Blueprint: Managing Multi-Jurisdiction US Tax Workflows for Foreign Tech Stacks](https://scoix.com/tax-compliance/us-sales-tax-european-companies-compliance/) · [Markdown brief](./2026-12-31-us-sales-tax-european-companies-compliance.md)
 - **2026-12-30** — [Architectural Analysis of Agentic Coordination Debt and API Resource Squeezes](https://scoix.com/company-formation/saastr-3-humans-21-agents-revenue-growth-unit-economics/) · [Markdown brief](./2026-12-30-saastr-3-humans-21-agents-revenue-growth-unit-economics.md)
